@@ -18,7 +18,7 @@ function buildNav() {
   for (let i of items) links += `<a href="details.html?id=${i.id}">${i.name}</a>`;
   links += '</div></div>';
   for (let p of pages.slice(2)) links += `<a href="${p[0]}">${p[1]}</a>`;
-  document.getElementById('nav').innerHTML = `<a class="logo" href="index.html">NEXT<b>LEVEL</b></a><nav>${links}</nav>`;
+  document.getElementById('nav').innerHTML = `<a class="logo" href="index.html"><img src="images/logo.png" alt="Next Level Gaming &amp; Esports Arena logo"></a><nav>${links}</nav>`;
 }
 buildNav();
 
