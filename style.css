@@ -44,4 +44,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(max-width:760px){.hero,.formwrap{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.hero-art span{animation:none}}
 
-.logo img{height:46px;width:auto;display:block}
+.logo img{height:46px;width:auto;display:block}.logo img{height:46px;width:auto;display:block}

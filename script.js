@@ -1,4 +1,4 @@
-// all the packages and experiences live in one array so every page can use them
+﻿// all the packages and experiences live in one array so every page can use them
 const items = [
   {id:'gamer-pass', name:'Ultimate Gamer Pass', type:'Package', price:1500, purpose:'Unlimited gaming access for a full day.', includes:['PC gaming','Console gaming','High-speed internet','Snack voucher','Tournament entry']},
   {id:'vip', name:'VIP Gaming Experience', type:'Package', price:1500, purpose:'Premium gaming experience with exclusive facilities.', includes:['Private gaming booth','Premium gaming equipment','Food and drinks','Priority booking','Personal gaming assistant']},
