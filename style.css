@@ -43,3 +43,5 @@ footer{text-align:center;padding:30px;background:var(--panel);margin-top:40px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cyan)}
 @media(max-width:760px){.hero,.formwrap{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.hero-art span{animation:none}}
+
+.logo img{height:46px;width:auto;display:block}
